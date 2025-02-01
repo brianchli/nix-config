@@ -17,7 +17,6 @@
   # Related Discussion: https://discourse.nixos.org/t/darwin-again/29331
   environment.systemPackages = with pkgs; [
     git 
-    alacritty 
     neovim
   ];
 
@@ -44,6 +43,7 @@
 
     # `brew install --cask`
     casks = [
+      "alacritty"
       "google-chrome"
       "firefox"
       "nikitabobko/tap/aerospace"
