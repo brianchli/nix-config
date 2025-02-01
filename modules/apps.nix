@@ -18,6 +18,12 @@
   environment.systemPackages = with pkgs; [
     git 
     neovim
+
+    eza
+    vivid
+
+    tmux
+
   ];
 
   # The apps installed by homebrew are not managed by nix, and not reproducible!
