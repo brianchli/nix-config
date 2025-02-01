@@ -38,7 +38,8 @@
 
     # `brew install`
     brews = [
-      # "aria2"  # download tool
+      "wget"
+      "curl"
     ];
 
     # `brew install --cask`

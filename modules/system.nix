@@ -23,6 +23,14 @@
 
       # other macOS's defaults configuration.
       # ......
+      dock.autohide = true;
+      dock.mru-spaces = false;
+      finder.AppleShowAllExtensions = true;
+      finder.FXPreferredViewStyle = "clmv";
+      loginwindow.LoginwindowText = "brian-m4";
+      screencapture.location = "~/Documents/screenshots";
+      screensaver.askForPasswordDelay = 10;
+
     };
   };
 
