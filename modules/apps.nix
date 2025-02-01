@@ -33,12 +33,17 @@
 
     taps = [
       "homebrew/services"
+
+      # SF Mono
+      "shaunsingh/SFMono-Nerd-Font-Ligaturized"
+
     ];
 
     # `brew install`
     brews = [
       "wget"
       "curl"
+      "powerlevel10k"
     ];
 
     # `brew install --cask`
@@ -47,6 +52,10 @@
       "google-chrome"
       "firefox"
       "nikitabobko/tap/aerospace"
+
+      "discord"
+
+      "font-sf-mono-nerd-font-ligaturized"
     ];
   };
 }
