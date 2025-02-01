@@ -46,6 +46,7 @@
     casks = [
       "google-chrome"
       "firefox"
+      "nikitabobko/tap/aerospace"
     ];
   };
 }
