@@ -21,6 +21,7 @@
     eza
     vivid
     tmux
+    tree
   ];
 
   # The apps installed by homebrew are not managed by nix, and not reproducible!
