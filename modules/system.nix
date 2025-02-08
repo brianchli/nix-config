@@ -32,6 +32,7 @@
       screensaver.askForPasswordDelay = 10;
 
     };
+
   };
 
   # Add ability to used TouchID for sudo authentication

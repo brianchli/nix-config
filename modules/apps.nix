@@ -16,14 +16,11 @@
   #
   # Related Discussion: https://discourse.nixos.org/t/darwin-again/29331
   environment.systemPackages = with pkgs; [
-    git 
+    git
     neovim
-
     eza
     vivid
-
     tmux
-
   ];
 
   # The apps installed by homebrew are not managed by nix, and not reproducible!
