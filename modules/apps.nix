@@ -22,6 +22,7 @@
     vivid
     tmux
     tree
+    rustup
   ];
 
   # The apps installed by homebrew are not managed by nix, and not reproducible!
