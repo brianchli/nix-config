@@ -41,6 +41,9 @@
       # SF Mono
       "shaunsingh/SFMono-Nerd-Font-Ligaturized"
 
+      # For borders and status bar
+      "FelixKratz/formulae"
+
     ];
 
     # `brew install`
@@ -52,6 +55,9 @@
       "nvm"
       "jq"
       "gh"
+      "borders"
+      "sketchybar"
+
     ];
 
     # `brew install --cask`
