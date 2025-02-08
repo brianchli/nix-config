@@ -50,6 +50,10 @@
       "wget"
       "curl"
       "powerlevel10k"
+      "fzf"
+      "nvm"
+      "jq"
+      "gh"
     ];
 
     # `brew install --cask`
@@ -58,10 +62,11 @@
       "google-chrome"
       "firefox"
       "nikitabobko/tap/aerospace"
-
       "discord"
+      "slack"
 
       "font-sf-mono-nerd-font-ligaturized"
+      "font-noto-sans-symbols-2"
     ];
   };
 }
