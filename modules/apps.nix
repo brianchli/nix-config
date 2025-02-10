@@ -57,7 +57,6 @@
       "jq"
       "gh"
       "borders"
-      "sketchybar"
 
     ];
 
