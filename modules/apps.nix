@@ -68,9 +68,11 @@
       "nikitabobko/tap/aerospace"
       "discord"
       "slack"
+      "spotify"
 
       "font-sf-mono-nerd-font-ligaturized"
       "font-noto-sans-symbols-2"
+      "font-jetbrains-mono-nerd-font"
     ];
   };
 }
