@@ -23,6 +23,11 @@
     tmux
     tree
     rustup
+    cmake
+    vscodium
+    iterm2
+    glow
+    ripgrep
   ];
 
   # The apps installed by homebrew are not managed by nix, and not reproducible!
@@ -73,6 +78,8 @@
       "font-sf-mono-nerd-font-ligaturized"
       "font-noto-sans-symbols-2"
       "font-jetbrains-mono-nerd-font"
+      "font-ubuntu-mono-nerd-font"
+      "font-lilex-nerd-font"
     ];
   };
 }
