@@ -28,6 +28,7 @@
     iterm2
     glow
     ripgrep
+    sketchybar
   ];
 
   # The apps installed by homebrew are not managed by nix, and not reproducible!
