@@ -16,20 +16,30 @@
   #
   # Related Discussion: https://discourse.nixos.org/t/darwin-again/29331
   environment.systemPackages = with pkgs; [
+
+    # essential
     git
     neovim
-    eza
-    vivid
-    tmux
-    tree
+    ripgrep
+
+    # build tools
     rustup
     cmake
+
+    # text editors
     vscodium
-    iterm2
     glow
-    ripgrep
+
+    # misc tools
+    tree
+    eza
+    vivid
+
+    # window management and status bar
+    aerospace
     sketchybar
     jankyborders
+
   ];
 
   # The apps installed by homebrew are not managed by nix, and not reproducible!
@@ -71,7 +81,6 @@
       "alacritty"
       "google-chrome"
       "firefox"
-      "nikitabobko/tap/aerospace"
       "discord"
       "slack"
       "spotify"
