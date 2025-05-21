@@ -29,6 +29,7 @@
     glow
     ripgrep
     sketchybar
+    jankyborders
   ];
 
   # The apps installed by homebrew are not managed by nix, and not reproducible!
@@ -62,7 +63,6 @@
       "nvm"
       "jq"
       "gh"
-      "borders"
 
     ];
 
