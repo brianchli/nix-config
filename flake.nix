@@ -37,11 +37,14 @@
     username = "brianli";
     system = "aarch64-darwin"; # aarch64-darwin or x86_64-darwin
     hostname = "brian-m4";
+    allowed-free-packages = [
+        "reaper"
+    ];
 
     specialArgs =
       inputs
       // {
-        inherit username hostname;
+        inherit username hostname allowed-free-packages;
       };
   in {
     darwinConfigurations."${hostname}" = darwin.lib.darwinSystem {
