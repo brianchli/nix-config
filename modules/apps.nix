@@ -1,5 +1,9 @@
-{ pkgs, lib, allowed-free-packages, ... }: {
-
+{
+  pkgs,
+  lib,
+  allowed-free-packages,
+  ...
+}: {
   ##########################################################################
   #
   #  Install all apps and packages here.
@@ -16,7 +20,6 @@
   #
   # Related Discussion: https://discourse.nixos.org/t/darwin-again/29331
   environment.systemPackages = with pkgs; [
-
     # essential
     git
     neovim
@@ -40,7 +43,6 @@
     aerospace
     sketchybar
     jankyborders
-
   ];
 
   # Currently, macOS applications installed via nix do not show up
@@ -73,7 +75,6 @@
 
       # For borders and status bar
       "FelixKratz/formulae"
-
     ];
 
     # `brew install`
@@ -85,7 +86,6 @@
       "nvm"
       "jq"
       "gh"
-
     ];
 
     # `brew install --cask`

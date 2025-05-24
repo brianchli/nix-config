@@ -19,7 +19,6 @@
       url = "github:lnl7/nix-darwin";
       inputs.nixpkgs.follows = "nixpkgs-darwin";
     };
-
   };
 
   # The `outputs` function will return all the build results of the flake.
@@ -33,12 +32,11 @@
     darwin,
     ...
   }: let
-
     username = "brianli";
     system = "aarch64-darwin"; # aarch64-darwin or x86_64-darwin
     hostname = "brian-m4";
     allowed-free-packages = [
-        "reaper"
+      "reaper"
     ];
 
     specialArgs =
