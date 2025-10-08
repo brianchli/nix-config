@@ -72,7 +72,6 @@
     };
 
     taps = [
-      "homebrew/services"
 
       # SF Mono
       "shaunsingh/SFMono-Nerd-Font-Ligaturized"
