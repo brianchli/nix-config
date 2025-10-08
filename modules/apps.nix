@@ -47,6 +47,8 @@
     # spaced repetition
     mochi
 
+    # python package management
+    uv
   ];
 
   # Currently, macOS applications installed via nix do not show up
