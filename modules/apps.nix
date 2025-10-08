@@ -24,6 +24,16 @@
     git
     neovim
     ripgrep
+    google-chrome
+    spotify
+
+    slack
+    discord
+
+    # window management and status bar
+    aerospace
+    sketchybar
+    jankyborders
 
     # build tools
     rustup
@@ -31,18 +41,18 @@
 
     # text editors
     vscodium
-    glow
 
-    # misc tools
+    # utilities
+    glow
+    wget
+    curl
+    fzf
+    jq
+    gh
     tree
     eza
     vivid
     reaper
-
-    # window management and status bar
-    aerospace
-    sketchybar
-    jankyborders
 
     # spaced repetition
     mochi
@@ -84,25 +94,15 @@
 
     # `brew install`
     brews = [
-      "wget"
-      "curl"
-      "powerlevel10k"
-      "fzf"
       "nvm"
-      "jq"
-      "gh"
+      "powerlevel10k"
     ];
 
     # `brew install --cask`
     casks = [
-      "alacritty"
-      "google-chrome"
-      "firefox"
-      "discord"
-      "slack"
-      "spotify"
-      "microsoft-teams"
-
+      "alacritty" # using the nix variant causes missing terminfo issue
+      "firefox" # unfortunately we need to use this as the linux distro does not support passkey natively
+      "microsoft-teams" # only old school teams is available on nix which has been deprecated
       "font-sf-mono-nerd-font-ligaturized"
       "font-noto-sans-symbols-2"
       "font-jetbrains-mono-nerd-font"

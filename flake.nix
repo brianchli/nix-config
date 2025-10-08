@@ -35,9 +35,14 @@
     username = "brianli";
     system = "aarch64-darwin"; # aarch64-darwin or x86_64-darwin
     hostname = "brian-m4";
+
     allowed-free-packages = [
       "reaper"
       "mochi"
+      "discord"
+      "google-chrome"
+      "slack"
+      "spotify"
     ];
 
     specialArgs =
