@@ -43,6 +43,10 @@
     aerospace
     sketchybar
     jankyborders
+
+    # spaced repetition
+    mochi
+
   ];
 
   # Currently, macOS applications installed via nix do not show up

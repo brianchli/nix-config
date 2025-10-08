@@ -37,6 +37,7 @@
     hostname = "brian-m4";
     allowed-free-packages = [
       "reaper"
+      "mochi"
     ];
 
     specialArgs =
