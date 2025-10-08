@@ -99,6 +99,7 @@
       "discord"
       "slack"
       "spotify"
+      "microsoft-teams"
 
       "font-sf-mono-nerd-font-ligaturized"
       "font-noto-sans-symbols-2"
